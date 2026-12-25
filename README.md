@@ -40,7 +40,7 @@ pip install -r requirements.txt
 jupyter notebook cifar10_cnn.ipynb
 ```
 
-Built for Google Colab with a GPU runtime. It is adapted from the [TensorFlow CNN tutorial](https://www.tensorflow.org/tutorials/images/cnn) (Apache 2.0), as edited by Prof. Eric Braude.
+Built for Google Colab with a GPU runtime. It is adapted from the [TensorFlow CNN tutorial](https://www.tensorflow.org/tutorials/images/cnn) (Apache 2.0).
 
 ## Tech
 
